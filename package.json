@@ -1,0 +1,21 @@
+{
+  "name": "saucedemo-automation",
+  "version": "1.0.0",
+  "description": "Enterprise Playwright Automation Framework - SauceDemo",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:smoke": "npx playwright test --grep @smoke --project=chromium",
+    "test:regression": "npx playwright test --grep @regression",
+    "test:checkout": "npx playwright test --grep @checkout --project=chromium",
+    "test:auth": "npx playwright test --grep @auth --project=chromium",
+    "test:headed": "npx playwright test --project=chromium --headed",
+    "test:debug": "npx playwright test --project=chromium --debug",
+    "report": "npx playwright show-report",
+    "install:browsers": "npx playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
